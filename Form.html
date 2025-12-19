@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        background-image: url(https://media.istockphoto.com/id/1325591025/photo/3d-render-of-magical-glowing-neon-and-fluorescent-inspirational-butterfly.jpg?s=1024x1024&w=is&k=20&c=KRTwP0nxl7IJB0dibafz8gYwignD6puFe1vW2Mz0a2U=);
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    div{
+        box-shadow: black 20px 20px 20px ;
+        border-radius: 100px;
+        width: 40%;
+       
+        font-size: x-large;
+        display: flex;
+        flex-direction: column;
+        align-items: center;  
+        color: white;
+      }
+      input{
+        width: 300px;
+        height: 40px;
+        border: 3px black solid;
+        border-radius: 50px;
+    }
+    button{
+        width: 150px;
+        height: 40px;
+        background-color: aqua;
+        font-size: large;
+        color: aliceblue(255,255,255);
+        border: 3px solid black;
+        border-radius: 30px;
+    }
+    td{
+        padding-bottom:20px;
+    }
+    ::placeholder{
+        font-size: larger;
+        padding-left: 40px;
+
+    }
+    #demo{
+        width: 200px;
+        height: 20px;
+        background-color: bisque;
+    }
+</style>
+<body>
+    <div>
+        <h1> Login form</h1>
+        <form>
+            <table>
+                <tr>
+                    <td><label for="na">Name</label></td>
+                    <td><input type="text" id="na" placeholder="Enter the Name"></td>
+                </tr>
+                <tr>
+                    <td><label for="nu">Number</label></td>
+                    <td><input type="number" id="nu" placeholder="Enter the Number"></td>
+                </tr>
+                <tr>
+                    <td><label for="em">Email</label></td>
+                    <td><input type="email" id="em" placeholder="Enter the Email"></td>
+                </tr>
+                <tr>
+                    <td><label for="pw">Password</label></td>
+                    <td><input type="password" id="pw" placeholder="Enter the Password"></td>
+                </tr>
+                <tr>
+                    <td><button>Sign in</button></td>
+                </tr>
+            </table>
+        </form>
+        <div id="demo"></div>
+    </div>
+</body>
+<script src="http://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit">
+
+</script>
+<script>
+    function googleTranslateElementInit(){
+        new google.translate.TranslateElement({pagelanguage:'en'},'demo');
+     }
+</script>
+</html>
+        
